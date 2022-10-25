@@ -2,7 +2,7 @@
 
 ### Project Name: Drexel Drift
 
-### Term/Year: Sp22
+### Term/Year: Spring 2022
 
 ### Team Members
 
@@ -14,7 +14,7 @@ Drexel Email: [df588@drexel.edu](mailto:df588@drexel.edu)
 
 Picture:
 
-![image3](uploads/3549ec5ad1219d6c42e2b90be5282908/image3.jpg)
+![image](https://user-images.githubusercontent.com/116600754/197679873-a993b057-dc76-428c-904f-962d7b78a067.png)
 
 First: Ahmad
 
@@ -24,7 +24,7 @@ Drexel Email: [aa4545@drexel.edu](mailto:aa4545@drexel.edu)
 
 Picture:
 
-![image5](uploads/1d6b61dba4cf6963200712681bdb1d4e/image5.jpg)
+![image](https://user-images.githubusercontent.com/116600754/197679893-66a31e2f-874c-47ed-aaf5-ca48e461e256.png)
 
 First: Kevin
 
@@ -34,7 +34,7 @@ Drexel Email: [kl3399@drexel.edu](mailto:kl3399@drexel.edu)
 
 Picture:
 
-![image7](uploads/4c2fdac89c54518c2de02fcd62f55f28/image7.jpg)
+![image](https://user-images.githubusercontent.com/116600754/197679908-8473aafd-97fe-47e5-bcdd-3016e07f3a1f.png)
 
 First: Andrew
 
@@ -44,7 +44,7 @@ Drexel Email: [amc826@drexel.edu](mailto:amc826@drexel.edu)
 
 Picture:
 
-![image4](uploads/863789660d798fb9ffdfabbc2281c261/image4.jpg)
+![image](https://user-images.githubusercontent.com/116600754/197679940-20760e44-3e6e-43b6-aafe-5d4d414a642a.png)
 
 Drexel Streams URL: https://1513041.mediaspace.kaltura.com/media/7071-G8-Race/1_wrz87d8m
 
@@ -60,7 +60,7 @@ The game features four different tracks (Mario’s Park, Uncle’s Home, Sus Tra
 
 ### Logo:
 
-![image6](uploads/1776c56b55bd30cf54abb9296eacb30e/image6.png)
+![image](https://user-images.githubusercontent.com/116600754/197679962-6cab0c49-ffb2-43bd-9538-d4a668b452f7.png)
 
 ### Abstract:
 
@@ -72,10 +72,10 @@ We remained curious and unsatisfied until we finally reached our desired project
 
 ### Screenshots:
 
-![image1](uploads/281c366aa350ac9b12427eb0615b5f46/image1.png)
+![image](https://user-images.githubusercontent.com/116600754/197680004-ba10c07e-a734-4c05-b344-fea77e4e6408.png)
 
 alt text: Screenshot of the car/track selection menu. 
 
-![image2](uploads/935fadff17d32cd48b2a02fef4363542/image2.png)
+![image](https://user-images.githubusercontent.com/116600754/197680067-17c385e4-531b-458e-86e6-b2cc4a51247f.png)
 
 alt text: The Borsche 711 drifting and backfiring around a corner on Uncle's Home. The speedometer shows that it is going 72 km/h around this corner.
