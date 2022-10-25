@@ -11,17 +11,17 @@ Drexel Drift is supported on Windows, MacOS, and Linux.
 * Download Drexel Drift -
 * Once downloaded, extract the file and save it in the desired location.
 
-![image1](uploads/e7ba563209fa5817aae1ce793981d78b/image1.png)
+![image](https://user-images.githubusercontent.com/116600754/197659534-a7fa151e-a84a-4cc8-a3ec-0883739d9bd6.png)
 
 * After extracting, Double click on the icon that appears like the one below.
 
-![image4](uploads/720122fc9b23608a563492513fd865b6/image4.png)
+![image](https://user-images.githubusercontent.com/116600754/197659582-dc843450-096a-459f-8eb9-e500fb0f8e8f.png)
 
 ### Navigate the Main Menu
 
 After the game is launched the initial screen will be the Main Menu
 
-![image2](uploads/9505cdd26a73dee8d61b10a1145d4257/image2.png)
+![image](https://user-images.githubusercontent.com/116600754/197659608-793728c4-f5a4-48c9-8546-a9db8a0758af.png)
 
 #### Menu Functionality
 
@@ -29,15 +29,15 @@ There will be three options to select when on the Main Menu.
 
 1. Play Button - This takes you to the vehicle/track selection screen for on-track racing.
 
-![image17](uploads/ef49c1aedf193f33945ab7fdc38825bb/image17.png)
+![image](https://user-images.githubusercontent.com/116600754/197659708-e71d7b17-ad7e-4759-9ac3-ccb48483ff4e.png)
 
 2. Story Button - Load up the Visual Novel Story Mode.
 
-![image12](uploads/e75010efe53c6692db6193c8ff06c954/image12.png)
+![image](https://user-images.githubusercontent.com/116600754/197659708-e71d7b17-ad7e-4759-9ac3-ccb48483ff4e.png)
 
 3. Exit - Close Drexel Drift.
 
-![image15](uploads/4b00e218a918e5445e5289ffb5bfa323/image15.png)
+![image](https://user-images.githubusercontent.com/116600754/197659727-eec929cd-fa04-4a25-acec-4d6b8384b0df.png)
 
 ### Select Vehicle & Track Menu
 
@@ -47,13 +47,13 @@ The option to select a vehicle and track will be prompted prior to entering the 
 
 A row of Images with the vehicle and vehicle's name will appear. To select the vehicle, click on its image.
 
-![image21](uploads/63ca119136437f8bab3505a1395b9008/image21.png)
+![image](https://user-images.githubusercontent.com/116600754/197659798-15d6488d-0715-4e86-8c50-4a1b72c61055.png)
 
 #### Track Selection
 
 After selecting a vehicle, A row of Images with the track and track name will appear. To select the track, click on its image.
 
-![image11](uploads/7972b26c3b479e14b801afde6ab875c7/image11.png)
+![image](https://user-images.githubusercontent.com/116600754/197659887-3b0916cd-0579-4c9f-96e3-14aa04681f5b.png)
 
 ### On Track Experience
 
@@ -63,9 +63,9 @@ After the selection of a track or Visual Novel led race, the track scene with a 
 
 The Main Vehicle Controls will be the WASD keys as well as the arrow keys.
 
-![image7](uploads/f6b1d6d74d8373c8bb319969d1415b2f/image7.png)
+![image](https://user-images.githubusercontent.com/116600754/197659920-ca9ffe9c-04cc-4d78-a369-b3e5b436fcda.png)
 
-![image3](uploads/4ff7be3b44e3e65e5b3f74047f1de52b/image3.png)
+![image](https://user-images.githubusercontent.com/116600754/197659929-60689e70-4f64-4f7b-b7b7-37d2a8d3113a.png)
 
 1. W / Up arrow - Accelerate the vehicle in a forward direction
 2. S / Down arrow - Decelerate the vehicle when moving forward. Otherwise, moves the vehicle in a backward direction.
@@ -77,7 +77,7 @@ The Main Vehicle Controls will be the WASD keys as well as the arrow keys.
 
 To track player movement, yellow checkpoints are implemented to keep the player on the track.
 
-![image14](uploads/7764efe72acea693476016a021446da9/image14.png)
+![image](https://user-images.githubusercontent.com/116600754/197659948-dfd0fd02-593e-4836-b914-b71c7d75584c.png)
 
 \*The player must cross all checkpoints in chronological order to complete a lap \*The checkpoints are non-contact game objects which can be driven through
 
@@ -93,53 +93,53 @@ Once a player passes the initial starting checkpoint, Three timers will be featu
 
 When the user correctly passes through all the checkpoints and cycles through the desired amount of laps, a finish line interface is prompted with two options for the user.
 
-![image6](uploads/2093dddfd95c491031f0e8acce145278/image6.png)
+![image](https://user-images.githubusercontent.com/116600754/197659967-dae78fa4-7e42-4ebf-9c71-cd9815a26240.png)
 
 4. Main Menu - Takes the user back to the main menu
 
-![image8](uploads/cf2574ec0ccbe44b160633f0923e34b1/image8.png)
+![image](https://user-images.githubusercontent.com/116600754/197660042-303e96e3-6236-4c7b-9faa-17d15b0ae289.png)
 
 5. Play Again - Loads the user back onto the same track, with the same vehicle
 
-![image13](uploads/fa75f14561616c55d380fc96c76dc813/image13.png)
+![image](https://user-images.githubusercontent.com/116600754/197660116-b02a24cd-15fc-40b4-b7c9-9ced1ec8b1fb.png)
 
 #### Pause Menu
 
 A pause Menu can be accessed on track when clicking the escape button. Here the user will have many features to choose from.
 
-![image9](uploads/9e489c3a0527c09af3ef6e1fa9f17b9d/image9.png)
+![image](https://user-images.githubusercontent.com/116600754/197660135-d9220371-63eb-4b95-af67-142e218feca9.png)
 
 1. Resume - Takes the user back to the track to resume race.
 
-![image18](uploads/a8d72c1b92c81610b74708431cc53c02/image18.png)
+![image](https://user-images.githubusercontent.com/116600754/197660176-3f240db8-458d-440b-8687-728ed37adb58.png)
 
 2. Restart - Loads the user back onto the same track, with the same vehicle.
 
-![image10](uploads/b0ab991d1a76d6da197ee0fbd1a5c8f4/image10.png)
+![image](https://user-images.githubusercontent.com/116600754/197660191-477ab299-4ef7-4f34-a501-1a8209df1c74.png)
 
 3. Main Menu - Takes the user back to the main menu
 
-![image16](uploads/2332d6d5d9fc8d7be23ee65147ae3222/image16.png)
+![image](https://user-images.githubusercontent.com/116600754/197660206-422db5ce-6ade-49b9-a4cb-b54394ea4963.png)
 
 4. Quit - Close Drexel Drift
 
-![image5](uploads/54e73577ebe6769fd61e37ed449b89dd/image5.png)
+![image](https://user-images.githubusercontent.com/116600754/197660232-a8cb2a8c-09a2-4af1-98ba-97824943fc42.png)
 
 5. Music Volume Slider - Adjust Music Volume
 
-![image20](uploads/d8163cec6f08ec3c0398b0d1619dfa16/image20.png)
+![image](https://user-images.githubusercontent.com/116600754/197660377-f237b578-353d-4e69-9738-0dd56d23b749.png)
 
 ### Visual Novel Story Mode
 
 After selecting the story button on the main menu, the user is taken into the Visual Novel Story.
 
-![image19](uploads/7a91e7ff117ba76440792751163b5776/image19.png)
+![image](https://user-images.githubusercontent.com/116600754/197660517-a09391c6-f455-4a98-8b94-1bb05cc1733b.png)
 
 #### Visual Novel Controls
 
 The Dialog system is activated with the click of a space bar to navigate through the story
 
-![image3](uploads/56e9aa797316cee0dae5741f44740c86/image3.png)
+![image](https://user-images.githubusercontent.com/116600754/197660548-13732a6f-ede2-4e2a-9e5b-abaeec9784df.png)
 
 #### Story Mode Led Races
 
