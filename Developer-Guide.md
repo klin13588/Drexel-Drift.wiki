@@ -1,9 +1,7 @@
 #### **Unity Base System Requirements**
 
-![image1](uploads/8e411bfd3341ffcc9fd5514f76cf43a6/image1.png)
-
-![image2](uploads/d14384bd4b6f1324261a8b85e3ef118b/image2.png)
-
+![image](https://user-images.githubusercontent.com/116600754/197659314-1ac1e170-a680-4e5f-a99e-a798dfc175bd.png)
+![image](https://user-images.githubusercontent.com/116600754/197659327-d0a24188-7001-47e4-a4e1-746a61f302fb.png)
 ---
 
 **TracksWithTimer.CS** : This script is applied to a vehichle and tracks the users collisions with the checkpoints. Their is then a live timer displayed with the users lap time, when the user collides with all the correct checkpoints, a finishline screen is then prompted with all time best lap time. On this finishline screen the user will also be able to select different options like returning to the main menu.
